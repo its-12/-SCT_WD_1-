@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Dreams - Premium Cake Orders</title>
+    <!-- Links to your separate CSS file for styling -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">🎂 Sweet Dreams</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#cakes" class="nav-link">Cakes</a></li>
+                <li><a href="#order" class="nav-link">Order</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Sweet Dreams Bakery</h1>
+            <p>Crafting delicious memories, one cake at a time</p>
+            <button class="cta-button" onclick="scrollToSection('order')">Order Your Dream Cake</button>
+        </div>
+    </section>
+
+    <!-- Cakes Section -->
+    <section id="cakes" class="cakes-section">
+        <h2 class="section-title">Our Featured Cakes</h2>
+        <div class="cakes-grid">
+            <div class="cake-card">
+                <div class="cake-image">🍰</div>
+                <div class="cake-info">
+                    <h3>Strawberry Delight</h3>
+                    <p>Fresh strawberries with vanilla cream</p>
+                    <div class="cake-price">₹100</div>
+                </div>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🎂</div>
+                <div class="cake-info">
+                    <h3>Chocolate Fantasy</h3>
+                    <p>Rich chocolate layers with fudge</p>
+                    <div class="cake-price">₹150</div>
+                </div>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🧁</div>
+                <div class="cake-info">
+                    <h3>Red Velvet Dream</h3>
+                    <p>Classic red velvet with cream cheese</p>
+                    <div class="cake-price">₹180</div>
+                </div>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🍓</div>
+                <div class="cake-info">
+                    <h3>Berry Bliss</h3>
+                    <p>Mixed berries with light sponge</p>
+                    <div class="cake-price">₹142</div>
+                </div>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🍫</div>
+                <div class="cake-info">
+                    <h3>Mocha Magic</h3>
+                    <p>Coffee-infused chocolate delight</p>
+                    <div class="cake-price">₹152</div>
+                </div>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🌸</div>
+                <div class="cake-info">
+                    <h3>Pink Princess</h3>
+                    <p>Rose-flavored cake with pink frosting</p>
+                    <div class="cake-price">₹155</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <h2 class="section-title">Place Your Order</h2>
+        <form class="order-form" id="orderForm">
+            <div class="form-group">
+                <label for="customerName">Your Name</label>
+                <input type="text" id="customerName" name="customerName" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="cakeType">Cake Type</label>
+                <select id="cakeType" name="cakeType" required>
+                    <option value="">Select a cake</option>
+                    <option value="strawberry">Strawberry Delight - $45</option>
+                    <option value="chocolate">Chocolate Fantasy - $50</option>
+                    <option value="redvelvet">Red Velvet Dream - $48</option>
+                    <option value="berry">Berry Bliss - $42</option>
+                    <option value="mocha">Mocha Magic - $52</option>
+                    <option value="pink">Pink Princess - $55</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="size">Cake Size</label>
+                <select id="size" name="size" required>
+                    <option value="">Select size</option>
+                    <option value="small">Small (6 inch)</option>
+                    <option value="medium">Medium (8 inch) - +$10</option>
+                    <option value="large">Large (10 inch) - +$20</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="deliveryDate">Delivery Date</label>
+                <input type="date" id="deliveryDate" name="deliveryDate" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Special Message (Optional)</label>
+                <textarea id="message" name="message" rows="3" placeholder="Any special requests or custom message for the cake..."></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Place Order</button>
+        </form>
+    </section>
+
+    <!-- Links to your separate JavaScript file for functionality -->
+    <script src="script.js"></script>
+</body>
+</html>
